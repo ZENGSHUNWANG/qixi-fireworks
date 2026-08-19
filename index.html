@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#05050d" />
+    <meta name="description" content="写给粥粥的七夕烟花" />
+    <title>祝粥粥七夕节快乐</title>
+    <link rel="stylesheet" href="./styles.css?v=3" />
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <div class="moon" aria-hidden="true"></div>
+    <div class="horizon" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <span class="seal">七夕</span>
+      <span class="topbar-title">星河长明 · 岁岁相伴</span>
+      <span class="date">2026.08.19</span>
+    </header>
+
+    <main class="stage">
+      <section class="intro" id="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">A NIGHT WRITTEN IN STARS</p>
+        <h1 id="intro-title">今夜，星河为你而亮</h1>
+        <button class="ignite-button" id="ignite" type="button">
+          <span class="spark-icon" aria-hidden="true">✦</span>
+          <span>点亮星河</span>
+        </button>
+      </section>
+
+      <p class="wish" id="wish" aria-live="polite">
+        人间七夕，星河长明<br />愿你的每个愿望，都被温柔照亮
+      </p>
+      <p class="sr-only" id="greeting">祝粥粥七夕节快乐</p>
+    </main>
+
+    <div class="corner-mark" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <script src="./script.js?v=3"></script>
+  </body>
+</html>
